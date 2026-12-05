@@ -2,7 +2,7 @@
 # AI Ludo Game
 
 def main():
-    print("Welcome to AI Ludo Game!")
+    print("Welcome to Ludo Game!")
     print("Human vs Computer")
 
 if __name__ == "__main__":
